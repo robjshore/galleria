@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.claude/
+*.zip
+*.tar.gz
+batch_classified/
+batch_ocrd/
+batch_split/
+batch_upload/
